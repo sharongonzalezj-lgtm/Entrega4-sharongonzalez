@@ -1,0 +1,12 @@
+selector(
+    propiedad:  valor:     Unknown property:'propiedad'
+)
+
+h1 (
+    color-black: #000000;
+    color-white: #FFFFFF;
+)
+
+h1(
+    color:  white;
+)

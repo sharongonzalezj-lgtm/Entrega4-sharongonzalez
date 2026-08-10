@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Inmobiliaria Horizonte</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+ 
+
+  <header>
+
+    <h1>Inmobiliaria Horizonte</h1>
+
+    <nav>
+
+      <ul>
+
+        <li><a href="#">Inicio</a></li>
+
+        <li><a href="#">Propiedades</a></li>
+
+        <li><a href="#">Servicios</a></li>
+
+        <li><a href="#">Contacto</a></li>
+
+      </ul>
+
+    </nav>
+
+    <div class="registro">
+
+      <a href="#">Registrarse</a>
+
+    </div>
+
+  </header>
+
+ 
+
+  <main>
+
+ 
+
+    <section class="hero">
+
+      <h2>Encontrá tu próxima casa</h2>
+
+      <p>Las mejores propiedades al mejor precio</p>
+
+      <a href="#" class="boton">Ver propiedades</a>
+
+    </section>
+
+    <section class="seccion-cards">
+
+      <h2>Propiedades destacadas</h2>
+
+      <div class="contenedor-cards">
+
+        <div class="card">
+
+          <h3>Casa en Palermo</h3>
+
+          <p>3 ambientes · Patio · Cochera</p>
+
+        </div>
+
+        <div class="card">
+
+          <h3>Departamento en Recoleta</h3>
+
+          <p>2 ambientes · Balcón · Luminoso</p>
+
+        </div>
+
+        <div class="card">
+
+          <h3>PH en Caballito</h3>
+
+          <p>4 ambientes · Terraza</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+ 
+
+    <section class="seccion-tarjetas">
+
+      <h2>Nuestros servicios</h2>
+
+      <div class="contenedor-tarjetas">
+
+        <div class="tarjeta">
+
+          <h3>Venta</h3>
+
+          <p>Te ayudamos a vender tu propiedad.</p>
+
+        </div>
+
+        <div class="tarjeta">
+
+          <h3>Alquiler</h3>
+
+          <p>Encontrá el alquiler ideal.</p>
+
+        </div>
+
+        <div class="tarjeta">
+
+          <h3>Tasaciones</h3>
+
+          <p>Valoramos tu propiedad con expertos.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+ 
+
+  <footer>
+
+    <div class="contenedor-footer">
+
+      <ul class="lista-footer">
+
+        <li><a href="#">Inicio</a></li>
+
+        <li><a href="#">Propiedades</a></li>
+
+        <li><a href="#">Contacto</a></li>
+
+      </ul>
+
+      <ul class="lista-footer">
+
+        <li><a href="#">Alquileres</a></li>
+
+        <li><a href="#">Ventas</a></li>
+
+        <li><a href="#">Tasaciones</a></li>
+
+      </ul>
+
+      <ul class="lista-footer">
+
+        <li><a href="#">Instagram</a></li>
+
+        <li><a href="#">Facebook</a></li>
+
+        <li><a href="#">WhatsApp</a></li>
+
+      </ul>
+
+    </div>
+
+    <div class="copyright">
+
+      <p>© 2026 Inmobiliaria Horizonte · contacto@horizonte.com</p>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

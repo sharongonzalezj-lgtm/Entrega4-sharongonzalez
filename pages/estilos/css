@@ -1,0 +1,119 @@
+body {
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background-color: #f2f2f2;
+
+  color: #333;
+
+}
+
+/* --------------------HEADER -----------*/
+
+header {
+
+  background-color: #1f2d3d;
+
+}
+
+h1 {
+
+  color: white;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+}
+
+ 
+
+nav ul li a {
+
+  color: white;
+
+  text-decoration: none;
+
+}
+
+.registro a {
+
+  color: #1f2d3d;
+
+  background-color: white;
+
+  text-decoration: none;
+
+}
+
+/* -----------------------MAIN---------- */
+
+/* HERO */
+
+.hero {
+
+  background-color: #324a67;
+
+  color: white;
+
+}
+
+.boton {
+
+  background-color: white;
+
+  color: #324a67;
+
+  text-decoration: none;
+
+}
+
+ 
+
+ 
+
+.card, .tarjeta {
+
+  background-color: white;
+
+}
+
+/* ---------------------FOOTER-------------- */
+
+footer {
+
+  background-color: #1f2d3d;
+
+  color: white;
+
+}
+
+ 
+
+.lista-footer {
+
+  list-style: none;
+
+}
+
+.lista-footer a {
+
+  color: white;
+
+  text-decoration: none;
+
+}
+
+.copyright {
+
+  border-top: 1px solid white;
+
+  text-align: center;
+
+}
+
+
+
+
